@@ -1,0 +1,4 @@
+Chapter 1
+* p.11 - The nature of uncertainty.  Frequentists presume that parameters and models are fixed and data is random -- the imaginary resampling of data (repeating of an experiment) results in a distribution of outcomes because the *data* is random.  Often, we assume that this resampling results in a normal distribution of possible outcomes.  In contrast, Bayesian considers the parameter (or model) to have a probability distribution, and the measurement itself is deterministic.  This means that there is, in fact, a real value to the thing measured, but the uncertainty can be attributed to measurement error, to variation in the underlying parameter, or to the underlying model. "Presumably, if we had more information, we could exactly predict everything". 
+
+Frequentist approach as a 'special case' of Bayesian inference
