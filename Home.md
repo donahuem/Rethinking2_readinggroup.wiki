@@ -10,8 +10,8 @@ Current Schedule
 * Feb 8 - Chapter 4 (Toby)
 * Feb 15 - Holiday
 * Feb 22 - Chapter 5 (Hendrikje)
-* Mar 1 - Chapter 6 (Jamie)
-* Mar 8 - Chapter 7 (Austin)
+* Mar 1 - Chapter 6 (Austin)
+* Mar 8 - Chapter 7 (Jamie)
 * Mar 15 - Spring Break
 * Mar 22 - Chapter 8 (Molly) 
 * Mar 29 - Chapter 9 (Sunny)
